@@ -75,9 +75,21 @@ Each exercise started from a specification, and we chose the topology, sized eve
 |---|---|---|---|---|---|---|---|
 | 3.97 V/V (11.98 dB) | 57.6 dB | 141.11 MHz | 65.43° | 49.9 ns | 0.47 mV | 5.26 mW | 8 pF |
 
-![Schematic](images/ex4_schematic.png)
+**Full amplifier**
 
-![Open-loop gain](images/ex4_open_loop_gain.png)
+![Full amplifier schematic](images/ex4_schematic.png)
+
+**Common-mode feedback (CMFB) circuit:** an error amplifier compares the average of the two outputs with a reference voltage and adjusts the bias of the output stage, keeping the output common-mode level fixed.
+
+![CMFB schematic](images/ex4_cmfb_schematic.png)
+
+**Bias and reference circuits**, built from technology devices only:
+
+![Bias circuits](images/ex4_bias_circuits.png)
+
+| Open-loop gain | Stability (phase margin 65.43°) |
+|---|---|
+| ![Open-loop gain](images/ex4_open_loop_gain.png) | ![Stability summary](images/ex4_stability.png) |
 
 ---
 
